@@ -1,0 +1,5 @@
+{
+  "name": "ProductLens AI",
+  "description": "Batch generate professional product photography from spreadsheets using Gemini Flash Image.",
+  "requestFramePermissions": []
+}
